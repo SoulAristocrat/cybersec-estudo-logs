@@ -8,7 +8,7 @@ Este repositorio nao tem senhas, flags ou passo a passo de resolucao dos desafio
 
 ## Progresso atual
 
-- **OverTheWire: Bandit** - atualmente na fase 6 / 36 (em andamento)
+- **OverTheWire: Bandit** - atualmente na fase 10 / 36 (em andamento)
 - **TryHackMe** - Planejo começar depois de terminar o Bandit do OverTheWire
 - **Scripts (Bash / Python)** - em breve
 
